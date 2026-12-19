@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tube" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="35%" stop-color="#4B5563"/>
+      <stop offset="55%" stop-color="#6B7280"/>
+      <stop offset="100%" stop-color="#030712"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="#FFFFFF"/>
+  <ellipse cx="200" cy="348" rx="95" ry="14" fill="url(#shadow)"/>
+  <!-- Seatpost Shaft -->
+  <g transform="rotate(-14 190 210)">
+    <rect x="168" y="95" width="38" height="245" rx="6" fill="url(#tube)"/>
+    <!-- Laser measurement ticks -->
+    <g stroke="#D1D5DB" stroke-width="2" stroke-opacity="0.7">
+      <line x1="176" y1="220" x2="190" y2="220"/>
+      <line x1="176" y1="235" x2="186" y2="235"/>
+      <line x1="176" y1="250" x2="190" y2="250"/>
+      <line x1="176" y1="265" x2="186" y2="265"/>
+      <line x1="176" y1="280" x2="190" y2="280"/>
+    </g>
+    <!-- Saddle Clamp Head -->
+    <path d="M150 74 L224 74 C232 74 236 88 224 98 L158 102 C146 102 142 82 150 74 Z" fill="#1F2937"/>
+    <rect x="152" y="64" width="68" height="14" rx="5" fill="#374151"/>
+    <circle cx="188" cy="84" r="6" fill="#9CA3AF"/>
+  </g>
+  <!-- Quick-release Seat Clamp -->
+  <g transform="translate(245, 250)">
+    <ellipse cx="32" cy="36" rx="34" ry="16" fill="#1F2937"/>
+    <ellipse cx="32" cy="32" rx="34" ry="16" fill="#374151"/>
+    <ellipse cx="32" cy="32" rx="22" ry="9" fill="#FFFFFF"/>
+    <rect x="60" y="25" width="48" height="10" rx="5" fill="#0F3D6B"/>
+    <circle cx="63" cy="30" r="7" fill="#9CA3AF"/>
+  </g>
+</svg>
+

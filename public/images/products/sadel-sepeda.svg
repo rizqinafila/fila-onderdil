@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="saddleTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#374151"/>
+      <stop offset="45%" stop-color="#1F2937"/>
+      <stop offset="100%" stop-color="#030712"/>
+    </linearGradient>
+    <linearGradient id="rail" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E5E7EB"/>
+      <stop offset="50%" stop-color="#9CA3AF"/>
+      <stop offset="100%" stop-color="#4B5563"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="#FFFFFF"/>
+  <ellipse cx="200" cy="308" rx="135" ry="20" fill="url(#shadow)"/>
+  <!-- Steel rails -->
+  <path d="M98 225 L132 276 L282 276 L292 248" fill="none" stroke="url(#rail)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M115 232 L144 268 L266 268 L274 246" fill="none" stroke="#6B7280" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Saddle base shell -->
+  <path d="M62 200 C60 226 95 240 165 244 C225 248 310 245 335 220 C346 208 338 196 318 196 Z" fill="#111827"/>
+  <!-- Saddle padded top -->
+  <path d="M64 196 C58 175 78 156 120 162 C170 169 225 182 288 178 C326 175 344 192 332 210 C318 228 242 232 162 228 C100 225 70 214 64 196 Z" fill="url(#saddleTop)"/>
+  <!-- Gel cushion contour -->
+  <path d="M92 178 C128 172 176 184 228 190 C268 194 302 188 316 196" fill="none" stroke="#4B5563" stroke-width="3" stroke-linecap="round"/>
+  <!-- Center relief channel -->
+  <ellipse cx="208" cy="192" rx="44" ry="8" fill="#0F172A" stroke="#374151" stroke-width="2"/>
+  <!-- Highlight sheen -->
+  <path d="M88 168 C126 164 176 176 226 180" fill="none" stroke="#6B7280" stroke-width="3" stroke-opacity="0.45" stroke-linecap="round"/>
+</svg>
+

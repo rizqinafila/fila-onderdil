@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#000" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shell" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E40AF"/>
+      <stop offset="45%" stop-color="#0F3D6B"/>
+      <stop offset="100%" stop-color="#0A192F"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="#FFFFFF"/>
+  <ellipse cx="200" cy="306" rx="140" ry="20" fill="url(#shadow)"/>
+  <!-- Straps -->
+  <path d="M138 232 L162 292 L205 292 L222 236" fill="none" stroke="#1F2937" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Inner Foam Liner -->
+  <path d="M58 216 C56 238 96 250 198 250 C294 250 338 236 342 212 Z" fill="#111827"/>
+  <!-- Outer Aerodynamic Shell -->
+  <path d="M54 208 C54 130 120 82 204 82 C292 82 348 134 344 206 C322 222 260 228 194 228 C120 228 70 220 54 208 Z" fill="url(#shell)"/>
+  <!-- Accent Stripe -->
+  <path d="M84 180 C138 158 228 156 322 182" fill="none" stroke="#EA580C" stroke-width="7" stroke-linecap="round"/>
+  <!-- Ventilation Slots -->
+  <g fill="#0F172A">
+    <path d="M114 134 C132 114 166 106 184 114 C174 134 146 146 114 134 Z"/>
+    <path d="M202 108 C236 104 268 112 284 128 C258 138 222 136 202 108 Z"/>
+    <path d="M286 146 C310 152 326 168 328 180 C306 178 290 166 286 146 Z"/>
+  </g>
+  <!-- Visor -->
+  <path d="M54 206 C38 206 32 216 42 222 C66 228 96 226 114 218 Z" fill="#1F2937"/>
+</svg>
+

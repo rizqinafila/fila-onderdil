@@ -1,0 +1,103 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary-700: #0f3d6b;
+  --color-primary-800: #0a2b4d;
+  --color-primary-50: #eaf1f8;
+  --color-accent-600: #c2410c;
+  --color-accent-700: #9a3412;
+  --color-accent-50: #fff1e8;
+  --color-success-700: #15803d;
+  --color-success-50: #ecfdf5;
+  --color-warning-700: #b45309;
+  --color-warning-50: #fffbeb;
+  --color-danger-700: #b91c1c;
+  --color-danger-50: #fef2f2;
+  --color-text: #111827;
+  --color-text-muted: #4b5563;
+  --color-surface: #ffffff;
+  --color-bg: #f6f8fb;
+  --color-border: #d1d5db;
+}
+
+[data-theme='dark'] {
+  --color-primary-700: #60a5fa;
+  --color-primary-800: #3b82f6;
+  --color-primary-50: #1e293b;
+  --color-accent-600: #ea580c;
+  --color-accent-700: #c2410c;
+  --color-accent-50: #431407;
+  --color-success-700: #4ade80;
+  --color-success-50: #052e16;
+  --color-warning-700: #fbbf24;
+  --color-warning-50: #451a03;
+  --color-danger-700: #f87171;
+  --color-danger-50: #450a0a;
+  --color-text: #f9fafb;
+  --color-text-muted: #d1d5db;
+  --color-surface: #111827;
+  --color-bg: #030712;
+  --color-border: #374151;
+}
+
+@layer base {
+  html {
+    font-size: 16px;
+    font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  }
+
+  body {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    line-height: 1.5;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 3px solid var(--color-accent-600);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Thermal 58mm Print Styling */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #thermal-receipt-print,
+  #thermal-receipt-print * {
+    visibility: visible;
+  }
+  #thermal-receipt-print {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 58mm;
+    padding: 4mm;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 11px;
+    color: #000 !important;
+    background: #fff !important;
+  }
+}
+
